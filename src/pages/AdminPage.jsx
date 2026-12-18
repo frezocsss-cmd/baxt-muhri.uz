@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { api, getToken, setToken } from '../lib/api.js'
+import { dataApi as api, getToken, setToken } from '../lib/data.js'
 import { formatSum } from '../lib/format.js'
 import Logo from '../components/ui/Logo.jsx'
 import AdminOrders from '../components/admin/AdminOrders.jsx'

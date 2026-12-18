@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { api } from '../../lib/api.js'
+import { dataApi as api } from '../../lib/data.js'
 import { formatSum } from '../../lib/format.js'
 
 function emptyForm(categories) {

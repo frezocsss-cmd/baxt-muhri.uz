@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { api } from '../../lib/api.js'
+import { dataApi as api } from '../../lib/data.js'
 import { formatSum, formatDate } from '../../lib/format.js'
 
 const STATUSES = [

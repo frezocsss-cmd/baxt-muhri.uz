@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { api } from '../lib/api.js'
+import { dataApi as api } from '../lib/data.js'
 import { useLang } from '../i18n.jsx'
 import CompactProductCard from '../components/catalog/CompactProductCard.jsx'
 import Reveal from '../components/ui/Reveal.jsx'

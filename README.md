@@ -10,6 +10,11 @@ prezentatsiyasi, nozik hover effektlari, GSAP ScrollTrigger + Lenis bilan silliq
 
 Brend logosi: `src/assets/photo_2026-12-18_21-34-03.jpg` (o'zgartirilmagan, nusxasi `public/logo.jpg`).
 
+> **Vaqtinchalik ma'lumotlar rejimi:** mahsulotlar va kategoriyalar `localStorage` da saqlanadi
+> (`src/lib/localStore.js`), dastlabki 12 mahsulot/8 kategoriya `server/seed.js` dan olinadi.
+> Adminda qo'shilgan mahsulotlar shu yerga yoziladi. API ga qaytish uchun
+> `src/lib/data.js` dagi `USE_LOCAL = true` ni `false` ga o'zgartiring.
+
 ---
 
 ## 1. Texnologiyalar

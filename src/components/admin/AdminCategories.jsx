@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { api } from '../../lib/api.js'
+import { dataApi as api } from '../../lib/data.js'
 
 export default function AdminCategories({ notify, onChanged }) {
   const [categories, setCategories] = useState([])

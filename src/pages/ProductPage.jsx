@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { api } from '../lib/api.js'
+import { dataApi as api } from '../lib/data.js'
 import { useLang } from '../i18n.jsx'
 import { formatSum } from '../lib/format.js'
 import { openTelegram, orderMessage } from '../lib/telegram.js'
